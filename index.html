@@ -1,0 +1,44 @@
+<html>
+    <head lang="en">
+        <meta charset="UTF-8" content="width=device-width, initial-scale=1.0">
+        <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <style>@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');</style>
+        <link rel="stylesheet" href="css\overall.css">
+        <title>Pixel Graphing Calculator</title>
+
+    </head>
+    <body>
+        <div class="topbar">
+            <label>Pixel Graphing Calculator</label>
+        </div>
+        <div class="display">
+           <canvas id="graphics"></canvas> 
+        </div>
+
+        <table class="buttonSection">
+            <tbody>
+                <tr class="r1">
+                    <td><button>y=</button></td> <td><button id="wind">window</button></td> <td><button>zoom</button></td> 
+                    <td><button>trace</button></td> <td><button>graph</button></td></tr>
+                <tr class="r2"><td><button>2nd</button></td> <td><button>mode</button></td> <td><button>del</button></td> <td></td> <td></td></tr>
+                <tr class="r3"><td><button>alpha</button></td> <td><button id="xton">X,T,θ,n</button></td> <td><button>stat</button></td> <td></td> <td></td></tr>
+                <tr class="r4"><td><button>math</button></td> <td><button>apps</button></td> <td><button>prgm</button></td> <td><button>vars</button></td> <td><button>clear</button></td></tr>
+                <tr class="r5"><td><button>x⁻¹</button></td> <td><button>sin</button></td> <td><button>cos</button></td> <td><button>tan</button></td> <td><button>^</button></td></tr>
+                <tr class="r6"><td><button>x²</button></td> <td><button>,</button></td> <td><button>(</button></td> <td><button>)</button></td> <td><button>÷</button></td></tr>
+                <tr class="r7"><td><button>log</button></td> <td><button>7</button></td> <td><button>8</button></td> <td><button>9</button></td> <td><button>x</button></td></tr>
+                <tr class="r8"><td><button>ln<</button></td> <td><button>4</button></td> <td><button>5</button></td> <td><button>6</button></td> <td><button>-</button></td></tr>
+                <tr class="r9"><td><button>sto→</button></td> <td><button>1</button></td> <td><button>2</button></td> <td><button>3</button></td> <td><button>+</button></td> </tr>
+                <tr class="r10"><td> </td> <td><button>0</button></td> <td><button>.</button></td> <td><button>(-)</button></td> <td><button>enter</button></td></tr>
+            </tbody>
+        </table>
+        <table class="arrows">
+            <tbody>
+                <tr><td></td> <td><button>⮝</button></td> <td></td></tr>
+                <tr><td><button>⮜</button></td> <td></td> <td><button>⮞</button></td></tr>
+                <tr><td></td> <td><button>⮟</button></td> <td></td></tr>
+            </tbody>
+        </table>
+        <script src="js\math.js"></script>
+    </body>
+</html>

@@ -1,0 +1,106 @@
+/*
+App is supposed to be 500w x 1000h
+00: CSS Variables
+01: Layouts
+02: Color
+03: Font
+04: Nice Decoration
+*/
+
+/*00*/
+:root{
+    --dark-mode-col: #000000;
+    --light-mode-col: rgb(255, 255, 255);
+    --system-theme: #FF546D; /*default theme*/
+
+    --current-mode: var(--light-mode-col);
+    --current-theme: var(--system-theme);
+    --current-click: var(--dark-mode-col);
+}
+
+:root.dark-mode{
+    --current-mode: var(--dark-mode-col);
+    --current-theme: var(--system-theme);
+    --current-click: var(--light-mode-col);
+}
+
+/*===================*/
+html *{
+    font-family: "Press Start 2P", system-ui;
+}
+
+body{
+    width: 520px;
+    height: 765px;
+    user-select: none;
+    background-color: var(--current-mode);
+    color: var(--current-theme);
+    border: 3px;
+    border-style: solid;
+    border-color: var(--current-theme);
+    align-items:center;
+}
+
+button{
+    background-color: var(--current-mode);
+    color: var(--current-theme); /*03*/
+    border-color: var(--system-theme);
+    border-style: solid;
+    border-width: 2px;
+}
+
+button:hover{
+    background-color: var(--current-theme);
+    color: var(--current-mode);/*03*/
+    border-color: var(--current-click);
+}
+
+button:active{
+    color: var(--current-click);/*03*/
+}
+
+/*============================================================*/
+.topbar{
+    border:2px;
+    border-style: solid;
+    border-color: var(--current-theme);
+    padding: 5px;
+    font-size:8pt;
+}
+
+.display{
+    /*01*/
+    border: 10px;
+    border-style: double;
+    height: 170px;
+}
+
+.buttonSection{
+    position: relative;
+}
+
+table, td{
+    border: none;
+    padding: 2px;
+}
+
+.buttonSection td button{
+    position: relative;
+    top: 10px;
+    left: 8px;
+    width:95px;
+    height: 50px;
+}
+
+#wind, #xton{font-size:75%;}
+
+.arrows{
+    position: absolute;
+    top:269px;
+    left:358px;
+}
+
+.arrows td button{
+    width: 30px;
+    height: 30px;
+}
